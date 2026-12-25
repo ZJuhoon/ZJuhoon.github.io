@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zhirou Zhang — Personal Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zhirou<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html" class="active">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item">
+          <a href="projects.html">Projects ▾</a>
+          <div class="dropdown-menu">
+            <a href="project-storytelling.html">Digital Storytelling (Project 1)</a>
+            <a href="project-silicone.html">Silicone Injection Machine</a>
+            <a href="project-robotics.html">Competitions</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="academics.html">Academics ▾</a>
+          <div class="dropdown-menu">
+            <a href="achievements.html">Academic Achievements</a>
+            <a href="coursework.html">Coursework</a>
+            <a href="learning-philosophy.html">Learning Philosophy</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="resume.html">Resume</a></li>
+        <li class="nav-item">
+          <a href="hobbies.html">Hobbies ▾</a>
+          <div class="dropdown-menu">
+            <a href="hobbies-travel.html">Traveling</a>
+            <a href="hobbies-anime.html">Anime &amp; Stardew</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero / Landing ===== -->
+  <header class="hero">
+    <div class="farm-bg" aria-hidden="true">
+      <span class="deco sun">🌞</span>
+      <span class="deco tree-left">🌳</span>
+      <span class="deco chick">🐔</span>
+      <span class="deco house-right">🏡</span>
+    </div>
+    <p class="eyebrow">Home — My Personal Portfolio</p>
+    <h1>Welcome to My Little World!</h1>
+    <p class="lead">
+      Hi, I'm Zhirou Zhang — a second-year mechanical engineering student at
+      Beijing University of Chemical Technology. This little corner of the
+      internet is my portfolio, where I share my projects, academics, and the
+      things I enjoy.
+    </p>
+    <div class="btn-row">
+      <a href="projects.html" class="btn btn-primary">View My Work</a>
+      <a href="contact.html" class="btn btn-ghost">Get In Touch</a>
+    </div>
+    <div class="decor">🌱 🏡 🐔 🌻</div>
+  </header>
+
+  <!-- ===== Self-introduction video ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">A Little Introduction</h2>
+      <p class="section-sub">Watch my self-introduction video to get to know me.</p>
+      <div class="video-frame">
+        <video src="assets/intro.mp4" poster="assets/poster.jpg" controls preload="metadata" playsinline></video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Playlist covers ===== -->
+  <section class="section alt">
+    <div class="container">
+      <h2 class="section-title">Songs on My Playlist</h2>
+      <p class="section-sub">A few tracks I love — album covers only, no audio here.</p>
+      <div class="music-grid">
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/dangerousworld.jpg" alt="爱不来 — 方大同" loading="lazy" /></div>
+          <figcaption><div class="mc-title">爱不来</div><div class="mc-artist">方大同</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/orangemoon.jpg" alt="小小虫 — 方大同" loading="lazy" /></div>
+          <figcaption><div class="mc-title">小小虫</div><div class="mc-artist">方大同</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/shoulingshui.jpg" alt="关键字 Intro — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">关键字 Intro</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/moonlight.jpg" alt="过程 — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">过程</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/moonlight.jpg" alt="I Want You — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">I Want You</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/wintersweet.jpg" alt="少年维持着烦恼 — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">少年维持着烦恼</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/shoulingshui.jpg" alt="热水澡 — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">热水澡</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/shoulingshui.jpg" alt="收敛水 — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">收敛水</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/wintersweet.jpg" alt="偷偷 — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">偷偷</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/shoulingshui.jpg" alt="关于小熊 — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">关于小熊</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/shoulingshui.jpg" alt="Hit the Rhyme — 蛋堡" loading="lazy" /></div>
+          <figcaption><div class="mc-title">Hit the Rhyme</div><div class="mc-artist">蛋堡</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/future.jpg" alt="公园 — 方大同" loading="lazy" /></div>
+          <figcaption><div class="mc-title">公园</div><div class="mc-artist">方大同</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/dangerousworld.jpg" alt="天气先生 — 方大同" loading="lazy" /></div>
+          <figcaption><div class="mc-title">天气先生</div><div class="mc-artist">方大同</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/beforeyou.jpg" alt="在我变成你之前 — Nerve Passenger" loading="lazy" /></div>
+          <figcaption><div class="mc-title">在我变成你之前</div><div class="mc-artist">Nerve Passenger</div></figcaption>
+        </figure>
+        <figure class="music-card">
+          <div class="mc-img"><img src="assets/music/speaker.jpg" alt="阿司匹林 — 王以太" loading="lazy" /></div>
+          <figcaption><div class="mc-title">阿司匹林</div><div class="mc-artist">王以太</div></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Highlights ===== -->
+  <section class="section alt">
+    <div class="container">
+      <h2 class="section-title">Explore My Portfolio</h2>
+      <p class="section-sub">Three ways to look around this little farm.</p>
+      <div class="grid">
+        <a href="projects.html" class="signboard">
+          <div class="card-icon">📋</div>
+          <h3>Projects &amp; Work</h3>
+          <p>Coursework, competitions, and ongoing design work — including my Digital Storytelling Project.</p>
+        </a>
+        <a href="academics.html" class="signboard">
+          <div class="card-icon">📚</div>
+          <h3>Academics</h3>
+          <p>Academic achievements, coursework, and my learning philosophy.</p>
+        </a>
+        <a href="resume.html" class="signboard">
+          <div class="card-icon">📄</div>
+          <h3>Resume</h3>
+          <p>A summary of my background and a downloadable PDF version of my resume.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="decor">🌱 🏡 🐔 🌻</div>
+    <p>© 2026 Zhirou Zhang · Personal Portfolio</p>
+  </footer>
+
+  <!-- ===== Background music (BB88) ===== -->
+  <audio id="bgm" src="assets/bb88.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+    <span id="musicIcon">🔇</span>
+    <span class="tip">Play music · BB88</span>
+  </button>
+
+  <script>
+    // Mobile menu
+    const h = document.getElementById('hamburger');
+    const n = document.getElementById('navLinks');
+    h.addEventListener('click', () => { h.classList.toggle('open'); n.classList.toggle('open'); });
+    n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { h.classList.remove('open'); n.classList.remove('open'); }));
+
+    // Background music toggle
+    const bgm = document.getElementById('bgm');
+    const toggle = document.getElementById('musicToggle');
+    const icon = document.getElementById('musicIcon');
+    toggle.addEventListener('click', () => {
+      if (bgm.paused) {
+        bgm.play().then(() => { icon.textContent = '🔊'; toggle.classList.add('playing'); })
+          .catch(() => { alert('Music could not be played in this browser.'); });
+      } else {
+        bgm.pause();
+        icon.textContent = '🔇';
+        toggle.classList.remove('playing');
+      }
+    });
+  </script>
+</body>
+</html>

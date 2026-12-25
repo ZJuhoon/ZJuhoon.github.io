@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silicone Injection Machine — Zhirou Zhang</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zhirou<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item">
+          <a href="projects.html" class="active">Projects ▾</a>
+          <div class="dropdown-menu">
+            <a href="project-storytelling.html">Digital Storytelling (Project 1)</a>
+            <a href="project-silicone.html">Silicone Injection Machine</a>
+            <a href="project-robotics.html">Competitions</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="academics.html">Academics ▾</a>
+          <div class="dropdown-menu">
+            <a href="achievements.html">Academic Achievements</a>
+            <a href="coursework.html">Coursework</a>
+            <a href="learning-philosophy.html">Learning Philosophy</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="resume.html">Resume</a></li>
+        <li class="nav-item">
+          <a href="hobbies.html">Hobbies ▾</a>
+          <div class="dropdown-menu">
+            <a href="hobbies-travel.html">Traveling</a>
+            <a href="hobbies-anime.html">Anime &amp; Stardew</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / <a href="projects.html">Projects</a> / Silicone Injection Machine</p>
+      <h2 class="section-title">Silicone Injection Machine — Structural Design</h2>
+      <p class="section-sub">Graduation-design structural project, co-guided with Shenzhen Xinjinli.</p>
+
+      <div class="photo-grid" style="margin-bottom:30px;">
+        <figure class="photo-card">
+          <div class="ph-img"><img src="assets/silicone/assembly.jpg" alt="SolidWorks assembly cross-section" loading="lazy" /></div>
+          <figcaption>SolidWorks assembly — cross-section of the seal</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <div class="ph-img"><img src="assets/silicone/fea-pressure.jpg" alt="Contact pressure and bulk stress, D100 and D120" loading="lazy" /></div>
+          <figcaption>Contact pressure and bulk stress, D100 / D120</figcaption>
+        </figure>
+        <figure class="photo-card">
+          <div class="ph-img"><img src="assets/silicone/fea-stress.jpg" alt="SEEQV stress distribution, D100 and D120" loading="lazy" /></div>
+          <figcaption>SEEQV stress distribution, D100 / D120</figcaption>
+        </figure>
+      </div>
+
+      <p>
+        This ongoing graduation-design project focuses on the structural design
+        of a silicone injection molding machine, co-guided with Shenzhen Xinjinli.
+        My part of the work is the finite-element analysis of the PTFE V-seal.
+      </p>
+
+      <h3 class="gallery-head" style="margin-top:26px;">My Role</h3>
+      <p>FEA analyst — finite element analysis in ANSYS.</p>
+      <ul class="facts" style="margin-top:14px;">
+        <li>Built FEA models to evaluate the seal's contact pressure along the V face and bulk von Mises stress.</li>
+        <li>Compared two conditions (D100, D120) and mapped the pressure and stress distribution to guide seal design and axial compression.</li>
+        <li>Worked from the SolidWorks assembly model and used ANSYS for stress and contact-pressure analysis.</li>
+      </ul>
+
+      <div class="table-wrap" style="margin-top:30px;">
+        <table>
+          <tbody>
+            <tr><th>Project</th><td>Silicone injection machine structural design</td></tr>
+            <tr><th>Collaboration</th><td>Shenzhen Xinjinli</td></tr>
+            <tr><th>My role</th><td>FEA analyst — ANSYS contact-pressure &amp; stress analysis</td></tr>
+            <tr><th>Tools</th><td>SolidWorks, ANSYS</td></tr>
+            <tr><th>Final output</th><td>Assembly model + seal contact-pressure / stress analysis</td></tr>
+            <tr><th>Status</th><td>In progress</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="placeholder" style="margin-top:30px;">
+        <div class="ph-icon">✏️</div>
+        <strong>Reflection</strong>
+        <p>The analysis helped me connect seal geometry, contact pressure and stress, and see how simulation guides a mechanical design.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="decor">🌱 🏡 🐔 🌻</div>
+    <p>© 2026 Zhirou Zhang · Personal Portfolio</p>
+  </footer>
+
+  <audio id="bgm" src="assets/bb88.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+    <span id="musicIcon">🔇</span>
+    <span class="tip">Play music · BB88</span>
+  </button>
+
+  <script>
+    const h = document.getElementById('hamburger');
+    const n = document.getElementById('navLinks');
+    h.addEventListener('click', () => { h.classList.toggle('open'); n.classList.toggle('open'); });
+    n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { h.classList.remove('open'); n.classList.remove('open'); }));
+
+    const bgm = document.getElementById('bgm');
+    const toggle = document.getElementById('musicToggle');
+    const icon = document.getElementById('musicIcon');
+    toggle.addEventListener('click', () => {
+      if (bgm.paused) {
+        bgm.play().then(() => { icon.textContent = '🔊'; toggle.classList.add('playing'); })
+          .catch(() => { alert('Music could not be played in this browser.'); });
+      } else {
+        bgm.pause(); icon.textContent = '🔇'; toggle.classList.remove('playing');
+      }
+    });
+  </script>
+</body>
+</html>

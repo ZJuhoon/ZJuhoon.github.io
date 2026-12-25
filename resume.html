@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Zhirou Zhang</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zhirou<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item">
+          <a href="projects.html">Projects ▾</a>
+          <div class="dropdown-menu">
+            <a href="project-storytelling.html">Digital Storytelling (Project 1)</a>
+            <a href="project-silicone.html">Silicone Injection Machine</a>
+            <a href="project-robotics.html">Competitions</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="academics.html">Academics ▾</a>
+          <div class="dropdown-menu">
+            <a href="achievements.html">Academic Achievements</a>
+            <a href="coursework.html">Coursework</a>
+            <a href="learning-philosophy.html">Learning Philosophy</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="resume.html" class="active">Resume</a></li>
+        <li class="nav-item">
+          <a href="hobbies.html">Hobbies ▾</a>
+          <div class="dropdown-menu">
+            <a href="hobbies-travel.html">Traveling</a>
+            <a href="hobbies-anime.html">Anime &amp; Stardew</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Resume</p>
+      <h2 class="section-title">Resume</h2>
+      <p class="section-sub">A summary of my background, with a downloadable PDF version.</p>
+
+      <div class="card">
+        <h3>Education</h3>
+        <p style="margin-top:6px;"><strong>Beijing University of Chemical Technology</strong></p>
+        <p>Mechanical Design, Manufacturing and Automation</p>
+        <p style="margin-top:6px;">Relevant Coursework: Advanced English</p>
+      </div>
+
+      <div class="card" style="margin-top:24px;">
+        <h3>Academic Experience</h3>
+        <p style="margin-top:10px;"><strong>English Resume Analysis</strong> — Advanced English, Sep 2026</p>
+        <ul style="margin:6px 0 0 20px; color:var(--muted);">
+          <li>Analyzed 3 sample English resumes to identify core sections, including contact information, education, work experience, and skills.</li>
+          <li>Compared resume and CV conventions in the U.S./North American context, focusing on purpose, content, length, and typical use.</li>
+          <li>Compared Chinese and English resume conventions across 15 information categories, emphasizing privacy, relevance, and fairness.</li>
+        </ul>
+        <p style="margin-top:16px;"><strong>Resume Bullet Writing Practice</strong> — Advanced English, Sep 2026</p>
+        <ul style="margin:6px 0 0 20px; color:var(--muted);">
+          <li>Applied the structure "Action Verb + What You Did + Specific Detail / Result" to strengthen English resume bullet points.</li>
+          <li>Revised vague experience statements into concise, evidence-based bullets while avoiding unsupported information.</li>
+        </ul>
+      </div>
+
+      <div class="card" style="margin-top:24px;">
+        <h3>Skills</h3>
+        <ul style="margin-top:6px; color:var(--muted);">
+          <li><strong>Resume Writing:</strong> English resume structure, resume/CV analysis, action-oriented bullet writing.</li>
+          <li><strong>Languages:</strong> Chinese; English coursework in Advanced English.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="decor">🌱 🏡 🐔 🌻</div>
+    <p>© 2026 Zhirou Zhang · Personal Portfolio</p>
+  </footer>
+
+  <audio id="bgm" src="assets/bb88.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+    <span id="musicIcon">🔇</span>
+    <span class="tip">Play music · BB88</span>
+  </button>
+
+  <script>
+    const h = document.getElementById('hamburger');
+    const n = document.getElementById('navLinks');
+    h.addEventListener('click', () => { h.classList.toggle('open'); n.classList.toggle('open'); });
+    n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { h.classList.remove('open'); n.classList.remove('open'); }));
+
+    const bgm = document.getElementById('bgm');
+    const toggle = document.getElementById('musicToggle');
+    const icon = document.getElementById('musicIcon');
+    toggle.addEventListener('click', () => {
+      if (bgm.paused) {
+        bgm.play().then(() => { icon.textContent = '🔊'; toggle.classList.add('playing'); })
+          .catch(() => { alert('Music could not be played in this browser.'); });
+      } else {
+        bgm.pause(); icon.textContent = '🔇'; toggle.classList.remove('playing');
+      }
+    });
+  </script>
+</body>
+</html>

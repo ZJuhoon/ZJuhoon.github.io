@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coursework — Zhirou Zhang</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Zhirou<span>.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item">
+          <a href="projects.html">Projects ▾</a>
+          <div class="dropdown-menu">
+            <a href="project-storytelling.html">Digital Storytelling (Project 1)</a>
+            <a href="project-silicone.html">Silicone Injection Machine</a>
+            <a href="project-robotics.html">Competitions</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a href="academics.html" class="active">Academics ▾</a>
+          <div class="dropdown-menu">
+            <a href="achievements.html">Academic Achievements</a>
+            <a href="coursework.html">Coursework</a>
+            <a href="learning-philosophy.html">Learning Philosophy</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="resume.html">Resume</a></li>
+        <li class="nav-item">
+          <a href="hobbies.html">Hobbies ▾</a>
+          <div class="dropdown-menu">
+            <a href="hobbies-travel.html">Traveling</a>
+            <a href="hobbies-anime.html">Anime &amp; Stardew</a>
+          </div>
+        </li>
+        <li class="nav-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / <a href="academics.html">Academics</a> / Coursework</p>
+      <h2 class="section-title">Coursework</h2>
+      <p class="section-sub">Relevant courses across my mechanical engineering program.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Course</th><th>Area</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Advanced English</td>
+              <td>English / Communication</td>
+              <td>Resume analysis, academic and professional English writing.</td>
+            </tr>
+            <tr>
+              <td>Mechanical core courses</td>
+              <td>Mechanical Engineering</td>
+              <td>Core mechanical engineering fundamentals: analyzing forces and structures, machine design principles, and applying physics to real mechanical systems.</td>
+            </tr>
+            <tr>
+              <td>Math &amp; fundamentals</td>
+              <td>Mathematics</td>
+              <td>Mathematical and basic-science foundations: modeling problems quantitatively and the science that underpins engineering systems.</td>
+            </tr>
+            <tr>
+              <td>Programming &amp; control</td>
+              <td>Engineering Software</td>
+              <td>Programming and engineering software: writing basic code, working with control logic, and using software tools for engineering tasks.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="placeholder" style="margin-top:30px;">
+        <div class="ph-icon">📖</div>
+        <strong>To be completed</strong>
+        <p>Replace the placeholder rows with the actual courses you took, grouped by area, and describe the skills each one helped you build.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="decor">🌱 🏡 🐔 🌻</div>
+    <p>© 2026 Zhirou Zhang · Personal Portfolio</p>
+  </footer>
+
+  <audio id="bgm" src="assets/bb88.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+    <span id="musicIcon">🔇</span>
+    <span class="tip">Play music · BB88</span>
+  </button>
+
+  <script>
+    const h = document.getElementById('hamburger');
+    const n = document.getElementById('navLinks');
+    h.addEventListener('click', () => { h.classList.toggle('open'); n.classList.toggle('open'); });
+    n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { h.classList.remove('open'); n.classList.remove('open'); }));
+
+    const bgm = document.getElementById('bgm');
+    const toggle = document.getElementById('musicToggle');
+    const icon = document.getElementById('musicIcon');
+    toggle.addEventListener('click', () => {
+      if (bgm.paused) {
+        bgm.play().then(() => { icon.textContent = '🔊'; toggle.classList.add('playing'); })
+          .catch(() => { alert('Music could not be played in this browser.'); });
+      } else {
+        bgm.pause(); icon.textContent = '🔇'; toggle.classList.remove('playing');
+      }
+    });
+  </script>
+</body>
+</html>
